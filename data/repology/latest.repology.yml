@@ -1,14 +1,12 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kompose
+- repo: wakemeops
+  subrepo: devops
   binname: kompose
   visiblename: kompose
-  version: 1.38.0
-  origversion: 1.38.0-1
-  status: newest
-  summary: Docker compose to Kubernetes transformation tool
-  licenses:
-    - Apache-2.0
+  version: 1.30.0
+  origversion: 1.30.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_edge
   subrepo: testing
   srcname: kompose
@@ -61,15 +59,6 @@
     - alpine@jjtc.eu
   licenses:
     - Apache-2.0
-- repo: scoop
-  subrepo: main
-  binname: kompose
-  visiblename: kompose
-  version: 1.38.0
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
 - repo: arch
   subrepo: extra
   srcname: kompose
@@ -77,7 +66,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1
-  status: newest
+  status: outdated
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -126,7 +115,7 @@
   visiblename: app-containers/kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool to move from docker-compose to Kubernetes
   maintainers:
     - williamh@gentoo.org
@@ -147,7 +136,7 @@
 - repo: homebrew
   srcname: kompose
   visiblename: kompose
-  version: 1.38.0
+  version: 1.39.0
   origversion: null
   status: newest
   summary: Tool to move from `docker-compose` to Kubernetes
@@ -180,7 +169,7 @@
   visiblename: app-containers/kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool to move from docker-compose to Kubernetes
   maintainers:
     - williamh@gentoo.org
@@ -215,7 +204,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Go from Docker Compose to Kubernetes
   maintainers:
     - emcrisostomo@macports
@@ -232,7 +221,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1
-  status: newest
+  status: outdated
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -243,7 +232,18 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1
-  status: newest
+  status: outdated
+  summary: Docker compose to Kubernetes transformation tool
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kompose
+  binname: kompose
+  visiblename: kompose
+  version: 1.38.0
+  origversion: 1.38.0-1
+  status: outdated
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -300,7 +300,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool to help users who are familiar with docker-compose move to Kubernetes
   maintainers:
     - thomas.pham@ithings.ch
@@ -312,7 +312,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool to help users who are familiar with docker-compose move to Kubernetes
   maintainers:
     - thomas.pham@ithings.ch
@@ -356,7 +356,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1.7
-  status: newest
+  status: outdated
   summary: Go from Docker Compose to Kubernetes
   licenses:
     - Apache-2.0
@@ -369,7 +369,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1
-  status: newest
+  status: outdated
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -389,13 +389,22 @@
     - GPLv2
   categories:
     - Graphical desktop/Other
+- repo: scoop
+  subrepo: main
+  binname: kompose
+  visiblename: kompose
+  version: 1.39.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: solus
   srcname: kompose
   binname: kompose
   visiblename: kompose
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A tool to convert Docker Compose files to Kubernetes config files
   maintainers:
     - trevor@tbusk.com
@@ -409,7 +418,7 @@
   visiblename: kompose-dbginfo
   version: 1.38.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for kompose
   maintainers:
     - trevor@tbusk.com
@@ -424,7 +433,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0_2
-  status: newest
+  status: outdated
   summary: Tool to convert Docker Compose to Kubernetes
   maintainers:
     - filip@filiprojek.cz
@@ -436,7 +445,7 @@
   visiblename: kompose
   version: 1.38.0
   origversion: 1.38.0-1~ops2deb
-  status: newest
+  status: outdated
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -517,15 +526,6 @@
   visiblename: kompose
   version: 1.31.0
   origversion: 1.31.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.30.0
-  origversion: 1.30.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
