@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 25888464,
       "digest": "sha256:598c64dad4cb4aed04e530064daac3379bf44d7979e8d84ff591abcc04879d36",
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2026-11-24T18:59:27Z",
       "updated_at": "2026-11-24T18:59:30Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8809741,
       "digest": "sha256:1d1422c67da45b5d8d1fab98c5e600516862c1d8d873524a2ce5c72cdf82d96f",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-11-24T18:59:27Z",
       "updated_at": "2026-11-24T18:59:28Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 24472386,
       "digest": "sha256:bdbb2e97ef23e4cf835dfe7278f5c61e5201b4bcfbfba51620e765cd23edb4d7",
-      "download_count": 86,
+      "download_count": 100,
       "created_at": "2026-11-24T18:59:27Z",
       "updated_at": "2026-11-24T18:59:30Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7984783,
       "digest": "sha256:71145fef40b4d125cd9c62b058e4cf88e5723bd730397f897c29db9f30a2097e",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-11-24T18:59:27Z",
       "updated_at": "2026-11-24T18:59:28Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-darwin-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 25391288,
       "digest": "sha256:9a233e1e654f9cfb9ab179acc7d8b3082d509f3a3d3f587e46b095c1d183e538",
-      "download_count": 2523,
+      "download_count": 2756,
       "created_at": "2026-11-24T18:59:27Z",
       "updated_at": "2026-11-24T18:59:30Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8673942,
       "digest": "sha256:2fabb27ef6dcd664e4d9b813ad7f939db0316fe57195ec4b5ccdbbb2c5bd8948",
-      "download_count": 326,
+      "download_count": 359,
       "created_at": "2026-11-24T18:59:29Z",
       "updated_at": "2026-11-24T18:59:30Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24772792,
       "digest": "sha256:7afdbeaf736e9a26ea791cd81e8390861c3484ae519e8e0d8be8a7d3541871fe",
-      "download_count": 63,
+      "download_count": 68,
       "created_at": "2026-11-24T18:59:29Z",
       "updated_at": "2026-11-24T18:59:31Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-arm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8107934,
       "digest": "sha256:5fee17cb3dd918505cb89fa28b9669d32f0a166e664bda741848c249e5d16887",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-11-24T18:59:30Z",
       "updated_at": "2026-11-24T18:59:31Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-arm.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23920824,
       "digest": "sha256:388895871db14da25c9a4e790db94c398a31410bd8162d04acff185be144bd79",
-      "download_count": 91,
+      "download_count": 97,
       "created_at": "2026-11-24T18:59:30Z",
       "updated_at": "2026-11-24T18:59:32Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7661852,
       "digest": "sha256:4482e924a0634ae64a3fe14c364a7b638ffd78348b679e505c087e8f3b7e5f79",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-24T18:59:31Z",
       "updated_at": "2026-11-24T18:59:32Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-linux-arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 26142208,
       "digest": "sha256:663ae6648256b0f58120ed5a2b810c6739a2b068e68d813b2a7fbc82341a7730",
-      "download_count": 653,
+      "download_count": 734,
       "created_at": "2026-11-24T18:59:31Z",
       "updated_at": "2026-11-24T18:59:33Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-windows-amd64.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 8900931,
       "digest": "sha256:3ad8c29fb565c725c594500783051a0d347738347c57b3dcee334dd7c0b15001",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-11-24T18:59:31Z",
       "updated_at": "2026-11-24T18:59:32Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-windows-amd64.exe.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1150,
       "digest": "sha256:985bfd87605c17b215dac4d4b8747616796e43fd1af78f06fe079c9f26de9a16",
-      "download_count": 82,
+      "download_count": 83,
       "created_at": "2026-11-24T18:59:31Z",
       "updated_at": "2026-11-24T18:59:31Z",
       "browser_download_url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/SHA256_SUM"
