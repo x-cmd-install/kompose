@@ -58,12 +58,12 @@ x install kompose
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last60d | 2026-10-20 | 1 | 2 | 6 | 0 | 1 | 2 |
-| 90d | 2026-09-20 | 1 | 4 | 13 | 0 | 2 | 5 |
-| last180d | 2026-06-22 | 1 | 6 | 16 | 2 | 2 | 8 |
-| 360d | 2025-12-24 | 2 | 18 | 16 | 5 | 2 | 21 |
-| last720d | 2024-12-29 | 4 | 36 | 16 | 24 | 2 | 62 |
+| 30d | 2026-11-20 | 1 | 1 | 0 | 0 | 1 | 2 |
+| last60d | 2026-10-21 | 1 | 2 | 5 | 0 | 1 | 2 |
+| 90d | 2026-09-21 | 1 | 2 | 13 | 0 | 2 | 5 |
+| last180d | 2026-06-23 | 1 | 6 | 16 | 2 | 2 | 8 |
+| 360d | 2025-12-25 | 2 | 18 | 16 | 5 | 2 | 21 |
+| last720d | 2024-12-30 | 4 | 36 | 16 | 24 | 2 | 62 |
 
 ## Release 资产
 
@@ -83,19 +83,6 @@ x install kompose
 | [kompose-windows-amd64.exe.tar.gz](https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-windows-amd64.exe.tar.gz) | 8.5 MiB | `native/win/x64` |
 | [SHA256_SUM](https://github.com/kubernetes/kompose/releases/download/v1.39.0/SHA256_SUM) | 1.1 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kompose) 上共有 **50** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**23** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.38.0` | ⚠️ outdated |
-| Homebrew | `1.39.0` | ✅ latest |
-| Nix unstable | `1.39.0` | ✅ latest |
-| Void | `1.39.0` | ✅ latest |
-| Alpine edge | `1.31.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.39.0` | ✅ latest |
-
 ## 改进这些数据
 
 kompose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kompose` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -105,4 +92,4 @@ kompose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:22:21Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:55:17Z._

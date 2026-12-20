@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last60d | 2026-10-20 | 1 | 2 | 6 | 0 | 1 | 2 |
-| 90d | 2026-09-20 | 1 | 4 | 13 | 0 | 2 | 5 |
-| last180d | 2026-06-22 | 1 | 6 | 16 | 2 | 2 | 8 |
-| 360d | 2025-12-24 | 2 | 18 | 16 | 5 | 2 | 21 |
-| last720d | 2024-12-29 | 4 | 36 | 16 | 24 | 2 | 62 |
+| 30d | 2026-11-20 | 1 | 1 | 0 | 0 | 1 | 2 |
+| last60d | 2026-10-21 | 1 | 2 | 5 | 0 | 1 | 2 |
+| 90d | 2026-09-21 | 1 | 2 | 13 | 0 | 2 | 5 |
+| last180d | 2026-06-23 | 1 | 6 | 16 | 2 | 2 | 8 |
+| 360d | 2025-12-25 | 2 | 18 | 16 | 5 | 2 | 21 |
+| last720d | 2024-12-30 | 4 | 36 | 16 | 24 | 2 | 62 |
 
 ## Release assets
 
@@ -83,19 +83,6 @@ Lowest-scoring checks:
 | [kompose-windows-amd64.exe.tar.gz](https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-windows-amd64.exe.tar.gz) | 8.5 MiB | `native/win/x64` |
 | [SHA256_SUM](https://github.com/kubernetes/kompose/releases/download/v1.39.0/SHA256_SUM) | 1.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **50** distros on [repology.org](https://repology.org/project/kompose). **7** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.38.0` | ⚠️ outdated |
-| Homebrew | `1.39.0` | ✅ latest |
-| Nix unstable | `1.39.0` | ✅ latest |
-| Void | `1.39.0` | ✅ latest |
-| Alpine edge | `1.31.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.39.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kompose lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kompose` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +92,4 @@ Install metadata for kompose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:22:19Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:16Z._
