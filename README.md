@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,659 · **Forks**: 822 · **Open issues**: 843 · **Contributors**: 760
+- **Stars**: 10,658 · **Forks**: 822 · **Open issues**: 843 · **Contributors**: 760
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 1 | 1 | 7 | 0 | 1 | 2 |
-| 90d | 2026-09-25 | 1 | 2 | 15 | 0 | 2 | 5 |
-| last180d | 2026-06-27 | 1 | 6 | 18 | 2 | 2 | 8 |
-| 360d | 2025-12-29 | 2 | 18 | 18 | 5 | 2 | 21 |
-| last720d | 2025-01-03 | 4 | 36 | 18 | 23 | 2 | 62 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 1 | 1 | 6 | 0 | 1 | 2 |
+| 90d | 2026-09-26 | 1 | 2 | 15 | 0 | 2 | 5 |
+| last180d | 2026-06-28 | 1 | 6 | 18 | 2 | 2 | 8 |
+| 360d | 2025-12-30 | 2 | 18 | 18 | 5 | 2 | 21 |
+| last720d | 2025-01-04 | 4 | 36 | 18 | 23 | 2 | 62 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for kompose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:17:40Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:26:59Z._
