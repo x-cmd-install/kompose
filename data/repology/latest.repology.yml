@@ -2,82 +2,11 @@
   subrepo: devops
   binname: kompose
   visiblename: kompose
-  version: 1.34.0
-  origversion: 1.34.0-1~ops2deb
+  version: 1.36.0
+  origversion: 1.36.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.33.0
-  origversion: 1.33.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.32.0
-  origversion: 1.32.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.31.2
-  origversion: 1.31.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.31.1
-  origversion: 1.31.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.31.0
-  origversion: 1.31.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.30.0
-  origversion: 1.30.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: liguros_develop
-  srcname: app-containers/kompose
-  visiblename: app-containers/kompose
-  version: 1.35.0
-  origversion: null
-  status: legacy
-  summary: Tool to move from docker-compose to Kubernetes
-  maintainers:
-    - williamh@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - app-containers
 - repo: alpine_edge
   subrepo: testing
   srcname: kompose
@@ -91,6 +20,18 @@
     - alpine@jjtc.eu
   licenses:
     - Apache-2.0
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kompose
+  visiblename: kompose
+  version: 1.22.0
+  origversion: 1.22.0-bp155.2.20
+  status: outdated
+  summary: Go from Docker Compose to Kubernetes
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: kompose
@@ -135,9 +76,9 @@
   srcname: kompose
   binname: kompose
   visiblename: kompose
-  version: 1.38.0
-  origversion: 1.38.0-1
-  status: outdated
+  version: 1.39.0
+  origversion: 1.39.0-1
+  status: newest
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -218,6 +159,18 @@
   origversion: null
   status: rolling
   summary: Tool to move from `docker-compose` to Kubernetes
+- repo: nix_unstable
+  srcname: kompose
+  visiblename: kompose
+  version: 1.39.0
+  origversion: null
+  status: newest
+  summary: Tool to help users who are familiar with docker-compose move to Kubernetes
+  maintainers:
+    - thomas.pham@ithings.ch
+    - vincent@sbr.pm
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: app-containers/kompose
   visiblename: app-containers/kompose
@@ -241,6 +194,23 @@
   version: 1.38.0
   origversion: null
   status: outdated
+  summary: Tool to move from docker-compose to Kubernetes
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - app-containers
+- repo: liguros_develop
+  srcname: app-containers/kompose
+  visiblename: app-containers/kompose
+  version: 1.35.0
+  origversion: null
+  status: legacy
   summary: Tool to move from docker-compose to Kubernetes
   maintainers:
     - williamh@gentoo.org
@@ -284,9 +254,9 @@
   srcname: kompose
   binname: kompose
   visiblename: kompose
-  version: 1.38.0
-  origversion: 1.38.0-1
-  status: outdated
+  version: 1.39.0
+  origversion: 1.39.0-1
+  status: newest
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -295,9 +265,9 @@
   srcname: kompose
   binname: kompose
   visiblename: kompose
-  version: 1.38.0
-  origversion: 1.38.0-1
-  status: outdated
+  version: 1.39.0
+  origversion: 1.39.0-1
+  status: newest
   summary: Docker compose to Kubernetes transformation tool
   licenses:
     - Apache-2.0
@@ -349,15 +319,6 @@
     - vincent@sbr.pm
   licenses:
     - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: kompose
-  visiblename: kompose
-  version: 1.37.0
-  origversion: 1.37.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: nix_stable_26_05
   srcname: kompose
   visiblename: kompose
@@ -382,30 +343,6 @@
     - vincent@sbr.pm
   licenses:
     - Apache-2.0
-- repo: nix_unstable
-  srcname: kompose
-  visiblename: kompose
-  version: 1.39.0
-  origversion: null
-  status: newest
-  summary: Tool to help users who are familiar with docker-compose move to Kubernetes
-  maintainers:
-    - thomas.pham@ithings.ch
-    - vincent@sbr.pm
-  licenses:
-    - Apache-2.0
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kompose
-  visiblename: kompose
-  version: 1.22.0
-  origversion: 1.22.0-bp155.2.20
-  status: outdated
-  summary: Go from Docker Compose to Kubernetes
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Other
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: kompose
@@ -490,6 +427,18 @@
     - Apache-2.0
   categories:
     - debug
+- repo: vaur
+  srcname: kompose-git
+  binname: kompose-git
+  visiblename: kompose-git
+  version: r1759.6b704502
+  origversion: r1759.6b704502-1
+  status: rolling
+  summary: kompose takes a Docker Compose file and translates it into Kubernetes resources (git version).
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: kompose
@@ -525,8 +474,8 @@
   subrepo: devops
   binname: kompose
   visiblename: kompose
-  version: 1.36.0
-  origversion: 1.36.0-1~ops2deb
+  version: 1.37.0
+  origversion: 1.37.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -536,6 +485,69 @@
   visiblename: kompose
   version: 1.35.0
   origversion: 1.35.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.34.0
+  origversion: 1.34.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.33.0
+  origversion: 1.33.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.32.0
+  origversion: 1.32.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.31.2
+  origversion: 1.31.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.31.1
+  origversion: 1.31.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.31.0
+  origversion: 1.31.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kompose
+  visiblename: kompose
+  version: 1.30.0
+  origversion: 1.30.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
